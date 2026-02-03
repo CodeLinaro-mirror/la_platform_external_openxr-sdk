@@ -12,7 +12,7 @@ third_party {
   identifier {
     type: "Git"
     value: "https://github.com/KhronosGroup/OpenXR-SDK/"
-    version: "664dff183088518dfbee12b9afc00a36b1291241"
+    version: "57572a0e91890fe7183de25a62153aec955d64ba"
     closest_version: "release-1.1.50"
     primary_source: true
   }
