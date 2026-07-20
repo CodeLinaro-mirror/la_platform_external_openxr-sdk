@@ -15,14 +15,4 @@
 cc_library_headers {
     name: "openxr_headers",
     export_include_dirs: ["include"],
-    sdk_version: "current",
-}
-
-ndk_headers {
-    name: "ndk_openxr_headers",
-    from: "include",
-    to: "",
-    srcs: ["include/**/*.h"],
-    license: "LICENSE",
-    skip_verification: true,
 }
